@@ -1,6 +1,8 @@
 
 ## Listenarr
 
+Migrated to https://codeberg.org/fortera/listenarr
+
 Music discovery tool that provides recommendations through the ListenBrainz Labs similar-artists API, based on artists in Lidarr and feeding these recommendations back into Lidarr.<br />
 Forked from [Lidify](https://github.com/TheWicklowWolf/Lidify).
 
